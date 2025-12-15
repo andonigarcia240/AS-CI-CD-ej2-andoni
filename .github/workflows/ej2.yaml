@@ -5,7 +5,7 @@ on: push
 jobs:
   calidad_del_codigo:
     runs-on: ubuntu-latest
-    permisions:
+    permissions:
       security-events: write
     steps:
       - name: calidad
